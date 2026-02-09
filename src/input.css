@@ -1,0 +1,49 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Moon+Dance&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+@import "tailwindcss";
+
+/* @utility container {
+    margin:auto;
+} */
+
+@theme {
+  --padding-10: 400px;
+  --padding-c-50: 40px;
+  --padding-wrapper: 10px;
+  --margin-20: 200px;
+  --font-moonDance: "Moon Dance", cursive;
+}
+
+/* @layer base{
+    h1{
+        font-size :50px;
+    }
+     h2{
+        font-size:40px;
+    }
+     h3{
+        font-size:20px;
+    }
+} */
+
+
+/* @layer base{
+    h1{
+        @apply text-8xl
+
+        
+    }
+} */
+
+@layer components {
+    .submit{
+        @apply bg-blue-600 text-white rounded p-2 hover:bg-slate-600 transition duration-1000 
+    }
+   
+
+}
+
+
